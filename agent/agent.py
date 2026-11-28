@@ -21,7 +21,10 @@ agent = create_agent(
 
 def run_conversation():
     config = {"configurable" : {"thread_id":str(uuid4())}}
-    question = HumanMessage(content="I would like to request a refund")
+
+    text = "I would like to request a refund"
+    print(text)
+    question = HumanMessage(content=text)
     conversation = True
 
     while conversation:
@@ -36,4 +39,6 @@ def run_conversation():
             user_input = input("reply: \n")
             question = HumanMessage(content = user_input)
 
-    print("the job is done")
+    print("the job is done!")
+
+run_conversation()
