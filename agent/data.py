@@ -3,7 +3,7 @@ users_data = {
     "user123": {
         "book": {
             "price": 23,
-            "date": "2026-10-5"
+            "date": "2026-11-5"
         },
         "pen": {
             "price": 7,
@@ -29,7 +29,7 @@ users_data = {
     "user126": {
         "backpack": {
             "price": 45,
-            "date": "2026-10-2"
+            "date": "2026-11-2"
         },
         "water_bottle": {
             "price": 18,
