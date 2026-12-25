@@ -1,5 +1,7 @@
 .env
 .venv
 __pycache__
-.deepevalgraphify-out/cache/
+.deepeval
+graphify-out/cache/
 graphify-out/manifest.json
+graphify-out/.graphify_*
